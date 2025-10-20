@@ -1,0 +1,49 @@
+body {
+  background-color: #1e1e1e;
+  color: #d4d4d4;
+  font-family: 'Fira Code', monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin: 0;
+}
+
+.hero {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  flex-direction:row; /* para que mi texto y mi cursor esten juntos*/
+  padding-top: 60px; /*margin par ami header*/
+}
+
+
+#texto {
+  font-size: 2rem;
+  white-space: pre;
+}
+
+.error {
+  color: #f44747;
+}
+
+.success {
+  color: #6a9955;
+}
+
+.cursor {
+  display: inline-block;
+  width: 10px;
+  background: #d4d4d4;
+  animation: blink 1s steps(1) infinite;
+  margin-left: 2px;
+  height: 1.6rem;
+  vertical-align: bottom;
+}
+
+@keyframes blink {
+  50% {
+    background: transparent;
+  }
+}
